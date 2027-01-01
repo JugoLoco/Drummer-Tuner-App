@@ -4,7 +4,12 @@
 
 <h3 align="center">Afina tu batería con el micrófono del teléfono</h3>
 
-<p align="center">Versión 1.0 · Android 7 o superior · Pago único, sin suscripción · Sin anuncios · Funciona sin conexión</p>
+<p align="center">Versión 1.0 · Android 7 o superior · Pago único, sin suscripción · Sin anuncios</p>
+
+<p align="center">
+  <a href="https://cafecito.app/jugoloco/plans"><img src="imagenes/cafecito.png" width="260" alt="Comprar en Cafecito"></a><br>
+  <sub>$10.000 (pesos argentinos), una sola vez. La descarga se abre al aprobarse el pago.</sub>
+</p>
 
 <p align="center">
   <a href="#qué-hace">Qué hace</a> ·
@@ -58,21 +63,23 @@ Golpeas el tambor y Drummer Tuner te dice qué nota da, cuánto le falta y qué 
 
 ## Precio
 
-Drummer Tuner cuesta **$10.000** (pesos argentinos). Se paga una sola vez, por Cafecito, sin suscripción. Es menos de lo que vale un Tune-Bot.
+Drummer Tuner cuesta **$10.000** (pesos argentinos). Se paga una sola vez, por Cafecito. Es menos de lo que vale un Tune-Bot.
 
 <p align="center">
-  <a href="https://cafecito.app/jugoloco"><img src="imagenes/cafecito.png" width="260" alt="Comprar en Cafecito"></a>
+  <a href="https://cafecito.app/jugoloco/plans"><img src="imagenes/cafecito.png" width="260" alt="Comprar en Cafecito"></a>
 </p>
+
+Cafecito muestra el precio «por mes» porque así arma sus planes. Pagas un solo mes y la app te queda para siempre: no se renueva ni se cobra sola.
 
 <sub>Tune-Bot es marca de su titular. Drummer Tuner no tiene relación con esa marca.</sub>
 
 ## Instalar
 
-1. Compra la app en Cafecito y baja desde ahí el archivo de instalación (APK).
-2. Ábrelo en el teléfono. Si Android lo pide, permite instalar apps de ese origen.
+1. Compra **Drummer Tuner 1.0** en los [planes de Cafecito](https://cafecito.app/jugoloco/plans). Al aprobarse el pago, la descarga se abre en *Posts*. Bájala antes de que termine el mes.
+2. Abre el archivo en el teléfono. Si Android lo pide, permite instalar apps de ese origen.
 3. Abre Drummer Tuner, toca el micrófono y acepta el permiso.
 
-Cuando sale una versión nueva, la app la busca sola y se instala encima. Tus tambores guardados quedan.
+Cuando hay una versión nueva, la app te la ofrece al abrirla y se instala encima. Tus tambores guardados quedan.
 
 ## Cómo se usa
 
@@ -92,14 +99,14 @@ La *Guía*, dentro de la app, explica cada paso con más detalle.
 <summary><b>¿Tengo que pagar todos los meses?</b></summary>
 <br>
 
-No. Es un pago único, sin suscripción ni anuncios.
+No. Es un pago único. Cafecito dice «por mes», pero pagas uno solo: no se renueva ni se cobra sola.
 </details>
 
 <details>
-<summary><b>¿Funciona sin internet?</b></summary>
+<summary><b>¿Necesita internet?</b></summary>
 <br>
 
-Sí. Internet se usa solo para buscar y bajar versiones nuevas.
+Para afinar, no. Se conecta solo para buscar versiones nuevas y bajarlas.
 </details>
 
 <details>
@@ -118,7 +125,7 @@ No. Por ahora es solo para Android.
 
 ## Privacidad
 
-El micrófono se usa solo mientras la app escucha. El sonido se analiza dentro del teléfono: no se graba, no se guarda y no se envía. Internet se usa solo para buscar y bajar versiones nuevas de la app. La política completa está en *Ajustes*, dentro de la app.
+El micrófono se usa solo mientras la app escucha. El sonido se analiza dentro del teléfono: no se graba, no se guarda y no se envía. Internet se usa solo para buscar y bajar versiones nuevas, que están en Google Drive: como cualquier sitio, ve la dirección IP desde la que se piden. La app no envía nada más. La política completa está en *Ajustes*, dentro de la app.
 
 ## Versión 1.0
 
